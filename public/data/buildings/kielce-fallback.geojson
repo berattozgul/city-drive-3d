@@ -1,0 +1,86 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "kielce-ratusz",
+      "type": "Feature",
+      "properties": {
+        "name": "Ratusz w Kielcach (City Hall)",
+        "building": "public",
+        "height": 15,
+        "levels": 3,
+        "wallColor": "#eadcc1",
+        "wallMaterial": "plaster",
+        "roofColor": "#9d4e38",
+        "roofMaterial": "roof_tiles",
+        "roofShape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.6267, 50.8705],
+            [20.6272, 50.8705],
+            [20.6272, 50.8701],
+            [20.6267, 50.8701],
+            [20.6267, 50.8705]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kielce-palac-biskupow",
+      "type": "Feature",
+      "properties": {
+        "name": "Pałac Biskupów Krakowskich",
+        "building": "historic",
+        "height": 21,
+        "levels": 4,
+        "wallColor": "#e7d8be",
+        "wallMaterial": "stone",
+        "roofColor": "#9b4a33",
+        "roofMaterial": "roof_tiles",
+        "roofShape": "hipped"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.6261, 50.8691],
+            [20.6271, 50.8691],
+            [20.6271, 50.8685],
+            [20.6261, 50.8685],
+            [20.6261, 50.8691]
+          ]
+        ]
+      }
+    },
+    {
+      "id": "kielce-katedra",
+      "type": "Feature",
+      "properties": {
+        "name": "Bazylika Katedralna Wniebowzięcia NMP",
+        "building": "cathedral",
+        "height": 28,
+        "levels": 5,
+        "wallColor": "#eee3cf",
+        "wallMaterial": "plaster",
+        "roofColor": "#5f8a75",
+        "roofMaterial": "copper",
+        "roofShape": "gabled"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [20.6274, 50.8691],
+            [20.6283, 50.8691],
+            [20.6283, 50.8686],
+            [20.6274, 50.8686],
+            [20.6274, 50.8691]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+# Dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+.vite/
+public/cesium/
+coverage/
+
+# Environment files (keep .env.example committed)
+.env
+.env.local
+.env.*.local
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+*.tsbuildinfo
+.eslintcache
+
+# Editor & OS
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.DS_Store
+Thumbs.db
+Desktop.ini

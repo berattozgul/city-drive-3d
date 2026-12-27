@@ -1,0 +1,70 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "id": "sienkiewicza",
+      "type": "Feature",
+      "properties": { "name": "ul. Henryka Sienkiewicza", "highway": "pedestrian" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [20.622, 50.8726],
+          [20.6275, 50.8712],
+          [20.6335, 50.8693]
+        ]
+      }
+    },
+    {
+      "id": "ix-wiekow",
+      "type": "Feature",
+      "properties": { "name": "al. IX Wieków Kielc", "highway": "primary" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [20.6225, 50.8736],
+          [20.6295, 50.8734],
+          [20.634, 50.8731]
+        ]
+      }
+    },
+    {
+      "id": "warszawska",
+      "type": "Feature",
+      "properties": { "name": "ul. Warszawska", "highway": "secondary" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [20.6284, 50.8738],
+          [20.6283, 50.8705],
+          [20.6286, 50.8678]
+        ]
+      }
+    },
+    {
+      "id": "jana-pawla",
+      "type": "Feature",
+      "properties": { "name": "ul. Jana Pawła II", "highway": "secondary" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [20.6245, 50.8672],
+          [20.6275, 50.8674],
+          [20.6328, 50.8676]
+        ]
+      }
+    },
+    {
+      "id": "duza",
+      "type": "Feature",
+      "properties": { "name": "ul. Duża", "highway": "residential" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [20.6274, 50.8703],
+          [20.6276, 50.8692],
+          [20.6278, 50.8676]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+dist
+node_modules
+frontend
+package-lock.json
+public/cesium
+docs/phase-1-geographical-data-research.md
